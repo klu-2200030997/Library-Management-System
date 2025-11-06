@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: url('../img/view-3d-book-with-student.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Lighter overlay so the image is more visible */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2); /* reduced opacity */
+    z-index: -1;
+}
+
+/* Text color for contrast */
+.text-color {
+    color: #0b0b0b;
+}
+
+/* Buttons */
+.custom-bg {
+    background: #fcde67 !important;
+    color: #030e12 !important;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+.custom-bg:hover {
+    background: #e2c958 !important;
+    transform: scale(1.03);
+}
+
+/* Navbar with more transparency */
+.navbar {
+    background: rgba(252, 222, 103, 0.6) !important;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.navbar a {
+    color: #030e12 !important;
+    font-weight: bold;
+}
+.navbar a:hover {
+    color: #000 !important;
+}
+
+/* Footer with more transparency */
+.footer {
+    background: rgba(252, 222, 103, 0.6);
+    backdrop-filter: blur(4px);
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #030e12;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+/* Card styling: very light background to see image */
+.admin .card {
+    border: 2px solid #fcde67;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.65); /* more transparent */
+    backdrop-filter: blur(3px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card-columns:hover {
+    cursor: pointer;
+}
+
+.list-group-item-action.active {
+    background: #fcde67 !important;
+    border-color: #fcde67 !important;
+}
+
+.mid-align:before {
+    content: '';
+    display: inline-block;
+    height: 100%;
+    vertical-align: middle;
+    margin-right: -0.25em;
+}
+
+.non-underline-link {
+    text-decoration: none !important;
+}
+
+.bcontent {
+    margin-top: 10px;
+}
+
+.modal-size {
+    max-width: 80% !important;
+}
+.hero-title {
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSlideUp 2s ease-out forwards;
+}
+
+@keyframes fadeSlideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

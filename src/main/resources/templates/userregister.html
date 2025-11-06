@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns="http://www.thymeleaf.org" 
+      th:replace="base::layout(~{::div})">
+<head>
+    <title>Student Register</title>
+</head>
+
+<body>
+    <!-- Full screen flex container to center form -->
+    <div class="container-fluid min-vh-100 d-flex justify-content-center align-items-center">
+        <div class="row w-100">
+            <div class="col-md-4 offset-md-4 admin">
+                <div class="card">
+
+                    <div class="card-body px-5">
+                        <h3 class="text-center my-3"><strong>Register Student</strong></h3>
+
+                        <form th:action="@{/userregister}" method="post">
+
+                            <div class="form-group">
+                                <label for="firstname"><strong>First Name</strong></label>
+                                <input type="text" class="form-control" id="firstname" name="firstname"
+                                       placeholder="Enter first name.." required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="lastname"><strong>Last Name</strong></label>
+                                <input type="text" class="form-control" id="lastname" name="lastname"
+                                       placeholder="Enter last name.." required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="emailid"><strong>Email</strong></label>
+                                <input type="email" class="form-control" id="emailid" name="emailid"
+                                       placeholder="Enter email id.." required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="userId"><strong>User Id</strong></label>
+                                <input type="text" class="form-control" id="userId" name="userId"
+                                       placeholder="Enter user id.." required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mobileno"><strong>Mobile</strong></label>
+                                <input type="number" class="form-control" id="mobileno" name="mobileno"
+                                       placeholder="Enter mobile no.." required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="password"><strong>Password</strong></label>
+                                <input type="password" class="form-control" id="password" name="password"
+                                       placeholder="Enter password.." required>
+                                <small id="passwordHelpInline" class="text-muted"><strong>
+                                    Must be 8-20 characters long.
+                                </strong></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="city"><strong>Address</strong></label>
+                                <input type="text" class="form-control" id="city" name="address"
+                                       placeholder="Enter address" required>
+                            </div>
+
+                            <div class="container text-center">
+                                <button class="btn custom-bg text-color">
+                                    <strong>Register</strong>
+                                </button>
+                            </div>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
